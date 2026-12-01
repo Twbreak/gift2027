@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>2027 跨年交換禮物｜開獎</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- 字型用 preload 非阻塞載入：網路不通時不會卡住後面的程式，會先用系統字型 -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap"></noscript>
+<style>
+  :root {
+    --bg: #0d1430;
+    --surface: rgba(255, 255, 255, 0.06);
+    --line: rgba(255, 255, 255, 0.14);
+    --text: #f6f1e7;
+    --muted: #aeb3c8;
+    --gold: #f2c14e;
+    --gold-2: #f8e09a;
+    --warn: #ffb086;
+    --font: Huninn, "Microsoft JhengHei", "PingFang TC", sans-serif; /* 活動字型：粉圓 */
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  html { font-synthesis: none; }
+  b, strong, h1 { font-weight: 400; }
+  body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    background:
+      radial-gradient(900px 500px at 20% -10%, #2b3c7d 0%, transparent 60%),
+      radial-gradient(700px 400px at 110% 110%, #3d2052 0%, transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 520px;
+    margin: auto;
+    padding: 32px 20px calc(32px + env(safe-area-inset-bottom));
+    text-align: center;
+  }
+  .eyebrow { margin: 0 0 28px; font-size: 14px; letter-spacing: 0.2em; color: var(--gold); }
+  section[hidden] { display: none; }
+  h1 { margin: 0 0 8px; font-size: 26px; font-weight: 400; }
+  .lead { margin: 0 0 28px; font-size: 16px; color: var(--muted); line-height: 1.6; }
+  .gift { font-size: 88px; line-height: 1; margin-bottom: 20px; animation: bob 2.4s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(-8px) rotate(-3deg); } }
+
+  .btn {
+    appearance: none;
+    border: 0;
+    min-width: 200px;
+    padding: 16px 40px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #f8d97c, #e7ae2b);
+    color: #2a1d00;
+    font: inherit;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(231, 174, 43, 0.35), inset 0 -3px 0 rgba(0, 0, 0, 0.15);
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-ghost {
+    min-width: 0;
+    padding: 10px 24px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--line);
+    box-shadow: none;
+  }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .name {
+    min-height: 1.2em;
+    margin: 4px 0 24px;
+    font-size: clamp(56px, 18vw, 96px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--gold-2);
+    text-shadow: 0 0 40px rgba(242, 193, 78, 0.35);
+    word-break: break-word;
+  }
+  .name.count { color: var(--muted); text-shadow: none; }
+  .name.landed { animation: pop 0.5s cubic-bezier(0.2, 1.6, 0.4, 1); }
+  @keyframes pop { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+  .info {
+    margin: 0 0 28px;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .info strong { color: var(--text); font-weight: 400; }
+  .info .z { color: var(--gold-2); font-size: 1.3em; font-weight: 400; letter-spacing: 0.12em; }
+
+  textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 12px 14px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--text);
+    font: 15px/1.5 var(--font);
+    resize: vertical;
+    word-break: break-all;
+  }
+  .err { margin: 0 0 16px; font-size: 14px; color: var(--warn); }
+  .foot { margin: 36px 0 0; font-size: 12px; color: var(--muted); opacity: 0.6; }
+  .foot:empty { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gift, .name.landed { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">2027 跨年交換禮物</p>
+
+  <!-- 有開獎碼：先確認再開 -->
+  <section id="vLocked" hidden>
+    <div class="gift" aria-hidden="true">🎁</div>
+    <h1 id="vHello"></h1>
+    <p class="lead">確認旁邊沒人在偷看，<br>再按下面的按鈕開獎</p>
+    <button type="button" class="btn" id="vOpen">開獎</button>
+  </section>
+
+  <!-- 開獎結果 -->
+  <section id="vShown" hidden>
+    <p class="lead" id="vFor"></p>
+    <div class="name" id="vName" aria-live="polite"></div>
+    <p class="info">
+      <span id="vZLine" hidden><strong>你的注音組合</strong> <span class="z" id="vZ"></span><br></span>
+      <strong>禮物預算</strong> NT$500–800<br>
+      <strong>交換日期</strong> 12/31 現場交換<br>
+      記得只有你知道，別說出去
+    </p>
+    <button type="button" class="btn btn-ghost" id="vHide">收起來</button>
+  </section>
+
+  <!-- 沒有開獎碼：手動貼上 -->
+  <section id="vInput" hidden>
+    <h1>開獎</h1>
+    <p class="lead">貼上主持人私訊給你的開獎碼</p>
+    <textarea id="vCode" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="開獎碼或整個連結都可以"></textarea>
+    <p class="err" id="vErr" hidden>這組開獎碼不完整或打錯了，請跟主持人再要一次。</p>
+    <button type="button" class="btn" id="vSubmit">開獎</button>
+  </section>
+
+  <p class="foot" id="vFoot"></p>
+</main>
+
+<script src="shared.js"></script>
+<script>
+(() => {
+  'use strict';
+  const $ = (s) => document.querySelector(s);
+  const { decode, celebrate, reduceMotion } = window.Gift;
+  let data = null;
+
+  function show(id) {
+    for (const s of ['vLocked', 'vShown', 'vInput']) $('#' + s).hidden = s !== id;
+  }
+
+  function lock() {
+    $('#vHello').textContent = `嗨，${data.g}`;
+    $('#vFoot').textContent = `批次 ${data.b || '—'}`;
+    show('vLocked');
+  }
+
+  function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
+
+  async function reveal() {
+    const name = $('#vName');
+    $('#vFor').textContent = `${data.g}，你的送禮對象是`;
+    $('#vZLine').hidden = !data.z;
+    $('#vZ').textContent = data.z || '';
+    show('vShown');
+    $('#vHide').hidden = true;
+    if (!reduceMotion) {
+      name.classList.add('count');
+      for (const n of ['3', '2', '1']) {
+        name.classList.remove('landed');
+        name.textContent = n;
+        void name.offsetWidth;
+        name.classList.add('landed');
+        await wait(550);
+      }
+      name.classList.remove('count');
+    }
+    name.classList.remove('landed');
+    name.textContent = data.r;
+    void name.offsetWidth;
+    name.classList.add('landed');
+    $('#vHide').hidden = false;
+    celebrate(name);
+  }
+
+  function load(input) {
+    data = decode(input);
+    return !!data;
+  }
+
+  function init() {
+    const hash = location.hash.slice(1);
+    if (hash && load(hash)) { lock(); return; }
+    show('vInput');
+    $('#vErr').hidden = !hash;
+    $('#vFoot').textContent = '';
+  }
+
+  $('#vOpen').addEventListener('click', reveal);
+  $('#vHide').addEventListener('click', lock);
+  $('#vSubmit').addEventListener('click', () => {
+    if (load($('#vCode').value)) { $('#vErr').hidden = true; lock(); }
+    else $('#vErr').hidden = false;
+  });
+  window.addEventListener('hashchange', init);
+  init();
+})();
+</script>
+</body>
+</html>
